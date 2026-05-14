@@ -1,0 +1,21 @@
+category,name,description,price,badge
+Bebidas Espresso,Espresso Solo,Doble extracción de origen único Etiopía. Cuerpo intenso con notas de chocolate amargo y cítrico.,3.50,
+Bebidas Espresso,Americano,Espresso allargado con agua caliente filtrada. Limpio y equilibrado con retrogusto ahumado.,3.80,
+Bebidas Espresso,Cappuccino,Espresso con leche vaporizada y una capa generosa de espuma sedosa. Clásico italiano sin concesiones.,4.50,Popular
+Bebidas Espresso,Latte Vainilla,Doble espresso con leche entera vaporizada y sirope de vainilla artesanal. Suave y aromático.,5.20,Favorito de la casa
+Bebidas Espresso,Cortado,Espresso cortado con una parte igual de leche vaporizada. Para quienes aprecian el café sin rodeos.,4.00,
+Bebidas Espresso,Flat White,Doble ristretto con leche microespumada bien integrada. La opción del barista cuando quiere café de verdad.,5.00,Popular
+Bebidas Frías,Cold Brew 12h,Infusión en frío durante 12 horas con granos de Colombia. Suave, sin amargor y con toques de caramelo.,5.50,Favorito de la casa
+Bebidas Frías,Latte Helado,Doble espresso sobre hielo con leche entera. Simple y refrescante. Perfecto a cualquier hora.,4.80,
+Bebidas Frías,Matcha Latte Frío,Matcha ceremonial japonés batido con leche de avena sobre hielo. Vegano y antioxidante.,5.80,Popular
+Bebidas Frías,Frappe Moka,Espresso blended con chocolate, leche y hielo. Coronado con crema y virutas de cacao.,6.20,
+Bebidas Frías,Limonada de Jengibre,Limón recién exprimido con jengibre fresco, miel y agua con gas. Despertador natural sin cafeína.,4.50,
+Pasteles,Croissant de Mantequilla,Elaborado con masa hojaldrada 72 horas y mantequilla francesa AOP. Crujiente por fuera, tierno por dentro.,3.80,Favorito de la casa
+Pasteles,Banana Bread,Bizcocho húmedo de plátano maduro con nueces pecanas y pizca de canela. Horneado fresco cada mañana.,3.50,Popular
+Pasteles,Tarta de Queso New York,Base de galleta graham, relleno cremoso de queso Philadelphia y coulis de frambuesa. Porción generosa.,5.50,Popular
+Pasteles,Muffin de Arándanos,Muffin esponjoso cargado de arándanos frescos y ralladura de limón. Sin conservantes artificiales.,3.20,
+Pasteles,Brownie Triple Chocolate,Brownie denso con chocolate negro 70%, chips de chocolate con leche y cobertura de ganache.,4.50,Favorito de la casa
+Sándwiches,Club Clásico,Triple piso de pan tostado con pollo a la plancha, bacon, lechuga romana, tomate y mayonesa de hierbas.,8.50,Popular
+Sándwiches,Veggie Hummus,Ciabatta artesanal con hummus de garbanzo, aguacate, espinacas baby, pepino y zanahoria encurtida. 100% vegano.,7.80,
+Sándwiches,Caprese Caliente,Pan chapata tostado con mozzarella de búfala fundida, tomate pera y pesto de albahaca fresca.,8.20,Favorito de la casa
+Sándwiches,Sándwich de Salmón,Pan de centeno con salmón ahumado noruego, queso crema al eneldo, alcaparras y cebolla morada encurtida.,9.50,
